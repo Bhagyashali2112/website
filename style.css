@@ -1,0 +1,267 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+
+    background: url('../images/bg.jpg') no-repeat center center/cover;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* ===== GLOBAL BLUR OVERLAY ===== */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 15, 30, 0.75);
+    backdrop-filter: blur(10px);
+    z-index: -1;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+header a:hover {
+    color: cyan;
+}
+
+/* ===== PAGE TITLE ===== */
+h2 {
+    padding: 20px;
+}
+
+/* ===== DESTINATION GRID (HOME) ===== */
+.destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ===== CARDS (GLOBAL) ===== */
+.card {
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 12px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    width: 220px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 10px;
+}
+
+.card a {
+    display: block;
+    margin: 10px;
+    padding: 8px;
+    text-align: center;
+    background: cyan;
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px cyan;
+}
+
+/* ===== GRID (Flights / Hotels / Bus) ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ===== SMALL CARDS ===== */
+.small {
+    background: rgba(30, 41, 59, 0.6);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+/* ===== FORMS (LOGIN / REGISTER) ===== */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+form {
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+}
+
+form input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+form button {
+    padding: 10px 20px;
+    background: cyan;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #22d3ee;
+}
+
+/* ===== BOOKINGS ===== */
+.booking-card {
+    background: rgba(30, 41, 59, 0.6);
+    padding: 15px;
+    margin: 15px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: cyan;
+    border-radius: 10px;
+}
+
+/* ===== DESTINATION PAGE ===== */
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.overlay {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+    background: rgba(0,0,0,0.5);
+}
+
+/* SECTIONS */
+section {
+    padding: 30px 40px;
+}
+
+/* CULTURE */
+.culture {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.culture img {
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ===== HIDDEN GEMS FIX ===== */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* ===== LIST (Flights / Hotels / Bus) ===== */
+.list {
+    display: flex;
+    align-items: center;
+    background: rgba(30, 41, 59, 0.6);
+    margin-bottom: 15px;
+    border-radius: 10px;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.list img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.book-btn {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.book-btn:hover {
+    opacity: 0.8;
+}
+.card a {
+    display: block;
+    margin: 5px;
+    padding: 8px;
+    text-align: center;
+    background: cyan;
+    color: black;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.card a:last-child {
+    background: pink;
+}
